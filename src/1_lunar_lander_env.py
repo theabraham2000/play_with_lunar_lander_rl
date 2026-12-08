@@ -23,7 +23,7 @@ def run():
 
         while not (terminated or truncated):
 
-            action = env.action_space.sample()
+            action = 0 # env.action_space.sample()
 
             obs, reward, terminated, truncated, info = (
                 env.step(action)
